@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer" />
 
@@ -13,9 +15,32 @@
 
 <body>
 
+    <!-- mobile menu -->
+    <div id="mobile-menu" class="site-opener-menu">
+
+        <div class="mobile-menu">
+            <div id="btn-hide" class="btn-close-m border-box">
+                <a onclick="show_menu()"><i class="fa-solid fa-xmark"></i></a>
+            </div>
+            <ul>
+                <li><a href="#hero" onclick="show_menu()">HOME</a></li>
+                <li><a href="#articles" onclick="show_menu()">LATEST ARTICLES</a></li>
+                <li><a href="#authors" onclick="show_menu()">AUTHORS</a></li>
+                <li><a href="#community" onclick="show_menu()">COMMUNITY</a></li>
+            </ul>
+            <div class="btn-subscribe-m">
+                <a href="#" onclick="show_menu()">
+                    <i class="fa-solid fa-rocket"></i>SUBSCRIBE NOW
+                </a>
+            </div>
+        </div>
+
+    </div>
+
     <!-- NavBar -->
     <nav id="navbar" class="w-100">
         <div class="container d-flex">
+
             <div class="site-name">
                 <a href="#hero">The UX
                     <span class="text-orange">Review</span>
@@ -23,18 +48,22 @@
             </div>
 
             <div class="site-menu">
-                <a href="#">HOME</a>
+                <a href="#hero">HOME</a>
                 <i class="fa-solid fa-star"></i>
-                <a href="#">LATEST ARTICLES</a>
+                <a href="#articles">LATEST ARTICLES</a>
                 <i class="fa-solid fa-star"></i>
-                <a href="#">AUTHORS</a>
+                <a href="#authors">AUTHORS</a>
                 <i class="fa-solid fa-star"></i>
-                <a href="#">COMMUNITY</a>
+                <a href="#community">COMMUNITY</a>
             </div>
 
             <div class="site-subscribe">
                 <a href="#" class="border-box">SUBSCRIBE NOW</a>
             </div>
+
+            <a id="btn-show" class="site-opener border-box bx-shadow" onclick="show_menu()">
+                <i class="fa-solid fa-bars"></i>
+            </a>
         </div>
     </nav>
 
@@ -404,6 +433,7 @@
         <div class="container">
 
             <div class="row-1 d-flex">
+
                 <div class="footer-info">
                     <div class="d-flex">
                         <div><i class="fa-solid fa-pen-nib"></i></div>
@@ -433,6 +463,7 @@
                     <input type="text" placeholder="YOUR EMAIL ADDRESS" class="txt-email">
                     <button class="btn btn-submit">SUBSCRIBE</button>
                 </div>
+
             </div>
 
             <!-- copy right -->
@@ -450,6 +481,23 @@
 
         </div>
     </footer>
+
+    <!-- mobile menu show\hide -->
+    <script>
+        var mobileMenu = document.getElementById("mobile-menu");
+
+        function show_menu() {
+            if (mobileMenu.style.display === "none") {
+                //mobileMenu.classList.remove('mobile-menu-hide')
+                //mobileMenu.classList.add('mobile-menu-show')
+                mobileMenu.style.display = "block";
+            } else {
+                mobileMenu.style.display = "none";
+                //mobileMenu.classList.remove('mobile-menu-show')
+                //mobileMenu.classList.add('mobile-menu-hide')                
+            }
+        };
+    </script>
 
 </body>
 
