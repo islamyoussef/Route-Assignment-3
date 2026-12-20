@@ -1222,7 +1222,7 @@ a {
         .left-side h2,
         .left-side .text-red,
         .left-side .text-blue {
-            font-size: 4rem;
+            font-size: 3rem;
         }
 
         .left-side p {
@@ -1235,7 +1235,7 @@ a {
         }
 
         .container .left-side .buttons-box a {
-            font-size: 16px;
+            font-size: 14px;
         }
 
         .right-side .hero-img {
