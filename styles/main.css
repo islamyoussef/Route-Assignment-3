@@ -29,6 +29,10 @@
     --border-w4: 4px;
 }
 
+body::selection{
+    background-color: var(--color-orange-l);
+}
+
 body {
     font-family: EXO;
     background-color: beige;
@@ -243,6 +247,8 @@ a {
     background-color: rgba(0, 0, 0, 0.7);
     z-index: 101;
     position: fixed;
+
+    display: none;
 }
 
 .site-opener-menu .mobile-menu {
@@ -1221,7 +1227,7 @@ a {
         .left-side h2,
         .left-side .text-red,
         .left-side .text-blue {
-            font-size: 4rem;
+            font-size: 3rem;
         }
 
         .left-side p {
@@ -1234,7 +1240,7 @@ a {
         }
 
         .container .left-side .buttons-box a {
-            font-size: 16px;
+            font-size: 14px;
         }
 
         .right-side .hero-img {
