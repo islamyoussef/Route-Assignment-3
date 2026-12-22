@@ -29,10 +29,6 @@
     --border-w4: 4px;
 }
 
-body::selection {
-    background-color: var(--color-orange-l);
-}
-
 body {
     font-family: EXO;
     background-color: beige;
